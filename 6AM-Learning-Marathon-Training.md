@@ -21,9 +21,8 @@ I was inspired by [RubyConf AU 2017 - Self learning is a marathon not a sprint](
 
 ## I still want to know
 
-- [ ] a task list item
-- [ ] list syntax required
-- [ ] normal **formatting**, @mentions, #1234 refs
-- [ ] incomplete
-- [x] completed
+- [ ]
+- [ ]
+- [ ]
+
 
