@@ -27,7 +27,7 @@ for (let i of counter) {
   console.log(i)
 }
 ```
-* they used the package co `require('co')` and fetch `require('node-fetch') for the async call
+* they used the package co `require('co')` and fetch `require('node-fetch')` for the async call
 ```
 const url = "http://example.com/api/v1";
 const fetch = require('node-fetch');
