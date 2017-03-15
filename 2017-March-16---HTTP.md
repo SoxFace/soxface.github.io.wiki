@@ -38,12 +38,12 @@ Server: gws
 Set-Cookie: NID=99=O6f9dV4q0-TDHyAW5NYld6vXjuJyCvda618PuMRpFG_ULgvP8vY-zSKqsa56Mkm8R3CQjc4Q9nE3GGS6Af9m4HP1PwxvgH8f0qWedv-7siCPqaomtDuA18Y6VS_8yeSn; expires=Thu, 14-Sep-2017 23:06:34 GMT; path=/; domain=.google.com.au; HttpOnly
 Transfer-Encoding: chunked
 **X-Frame-Options: SAMEORIGIN**
-X-XSS-Protection: 1; mode=block```
+X-XSS-Protection: 1; mode=block
+```
 
 * I learned that the server codes are not as scary as I initially thought. 
 
 * The OPTIONS method is SUPER helpful!!!
-
 ```
 ~ $ http -v options https://api.github.com
 OPTIONS / HTTP/1.1
