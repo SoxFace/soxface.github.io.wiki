@@ -1,0 +1,1 @@
+[Moved notes to gitbooks](https://www.gitbook.com/book/soxface/6am-learning-marathon)
